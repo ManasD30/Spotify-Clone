@@ -1,0 +1,136 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: black;
+  color: white;
+}
+
+header {
+  height: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#hamburger {
+  padding: 7px 30px;
+  cursor: pointer;
+}
+
+#hamburger img {
+  width: 30px;
+  height: 30px;
+  background-color: #ffff00;
+  border: none;
+  filter: invert(1);
+  display: none;
+}
+
+.search {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+}
+
+.home {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #272727;
+}
+
+.searchArea {
+  width: 25vw;
+  height: 42px;
+  background-color: #272727;
+  border-radius: 300px;
+  border: none;
+  justify-content: space-around;
+}
+
+.home img {
+  width: 20px;
+  height: 20px;
+}
+
+.searchBar {
+  background: #00000000;
+  border: none;
+  width: 18vw;
+  height: inherit;
+}
+.searchBar:focus {
+  border: none;
+  outline: none;
+}
+
+.searchArea img {
+  width: 23px;
+  height: 23px;
+  margin-left: 5px;
+}
+
+.browseButton {
+  background-color: #00000000;
+  border: none;
+  border-radius: 300px;
+  margin-right: 5px;
+}
+
+.signIn {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+}
+
+.log-in {
+  height: 50px;
+  width: 100px;
+  border-radius: 300px;
+  font-weight: bolder;
+  border: none;
+  margin-inline: 25px;
+}
+
+.log-in:hover {
+  width: 102px;
+  height: 51px;
+}
+
+.sign-up {
+  height: 50px;
+  width: 60px;
+  border-radius: 300px;
+  font-weight: bolder;
+  border: none;
+  background-color: #000;
+  color: white;
+}
+
+.xyz {
+  background: #fff;
+  height: 25px;
+  margin: 16px;
+  width: 1px;
+}
+
+@media only screen and (max-width: 1200px) {
+  #hamburger img {
+    display: block;
+  }
+}
+@media only screen and (max-width: 816) {
+}
+@media only screen and (max-width: 360px) {
+}
+@media only screen and (max-width: 256px) {
+}
+@media only screen and (max-width: 221px) {
+}

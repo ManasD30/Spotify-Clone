@@ -1,0 +1,44 @@
+.border{
+    border: 2px solid red;
+    margin: 2px;
+}
+
+.flex{
+    display: flex;
+}
+
+.jcc{
+    justify-content: center;
+}
+
+.jcsb{
+    justify-content: space-between;
+}
+
+.alic{
+    align-items: center;
+}
+
+.font10{
+    font-size: 10px;
+}
+
+.bg-transparent{
+    background-color: #ffffff00;
+}
+
+.no-border{
+    border: none;
+}
+
+.text-white{
+    color: white;
+}
+
+:root {
+--vh: 1vh;
+}
+
+.dynamic-height {
+height: calc(var(--vh, 1vh) * 100);
+}

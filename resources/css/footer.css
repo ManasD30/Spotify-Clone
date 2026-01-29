@@ -1,0 +1,332 @@
+footer{
+    position: relative;
+    padding-top: 10px;
+}
+
+.sign-up-footer{
+    background: linear-gradient(90deg, #922473 0%, #773aa9 33%, #74a3df 100%);
+    display: flex;
+    width: 98.3vw;
+    height: 75px;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px;
+    margin: 10px;
+    position: absolute;
+    bottom: 0;
+    z-index: 1;
+    visibility: hidden;
+}
+
+.footer-text{
+    padding: 10px 25px;
+    text-align: start;
+}
+.footer-text h3 {
+    margin-bottom: 5px; 
+    font-size: 1rem;  
+}
+.footer-text p {
+    margin-top: 0; 
+    font-size: 1rem; 
+}
+.footer-sign-up{
+    height: 50px;
+    width: 150px;
+    border-radius: 300px;
+    font-weight: bolder;
+    border: none;
+    margin-inline: 25px;
+}
+
+.playbar{
+    min-height: 85px;
+    margin: 0px 10px;
+    width: calc(98.9vw-5px);
+    border-radius: 5px;
+    visibility: visible;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    background-color: rgb(21, 21, 21);
+}
+
+.playback{
+    width: 50vw;
+    height: 75px;
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.controls{
+    width: 20vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.controls img{
+    border: none;
+    background: none;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+#playButton{
+    filter: invert(1);
+}
+
+.controls > button{
+    cursor: pointer;
+}
+
+.seekbar{
+    position: absolute;
+    bottom: 10px;
+    height: 2px;
+    border-radius: 10px;
+    width: 50%;
+    background-color: #4f4f4f;
+    cursor: pointer;
+    z-index: 2;
+    margin-inline: 25%;
+    cursor: none;
+}
+
+.seekbarProgress{
+    position: absolute;
+    bottom: 10px;
+    height: 2px;
+    border-radius: 10px;
+    width : 0%;
+    background-color: #ffffff;
+}
+
+.circle{
+    width: 10px;
+    height: 10px;
+    border-radius: 300px;
+    background-color: rgb(18, 175, 68);
+    position: relative;
+    bottom: 4px;
+    left: 0%;
+    transition: left 0.1s;
+    cursor: pointer;
+}
+
+.currentSongInfo{
+    width: 25vw;
+    padding: 10px 20px;
+}
+
+.audioooo{
+    width: 300px;
+    height: 300px;
+}
+
+.aboveSeekbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    position: absolute;
+    bottom: 30px;
+}
+
+.elapsedTime{
+    cursor: pointer;
+    width: 10%;
+    color: #fff;
+}
+.totalTime{
+    cursor: pointer;
+    color: #fff;
+    width: 10%;
+    text-align: right;
+}
+
+.additional{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 25vw;
+}
+
+#songVolume{
+    margin-right: 5vw;
+    border: none;
+    background: none;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    filter: invert(1);
+}
+
+#songVolume:hover{
+    filter: invert(0.5);
+    content: "Volume";
+}
+  
+.volumeContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row-reverse;
+    gap: 20px;
+    position: relative;
+    left: -10%
+}
+.volumeContainer:hover .sliderContent,
+.volumeContainer .sliderContent:hover 
+{
+    visibility: visible;
+}
+.sliderContent{
+    padding: 25px;
+    border-radius: 5px 25px 25px 5px;
+    display: flex;
+    position: absolute;
+    left: 15%; /* Position to the right of the image */
+    align-items: center;
+    visibility: hidden;
+    background: transparent;
+    pointer-events: auto;
+}
+.slider {
+    position: relative;
+    width: 200px;
+    height: 10px;
+}
+.slider input{
+    position: absolute;
+    left: -6px;
+    top: 0;
+    width: 212px;
+    height: 10px;
+    -webkit-appearance: none;
+    background-color: transparent;
+    z-index: 99;
+}
+.slider input::-webkit-slider-thumb{
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    background-color: #222222;
+    border: 2px solid rgb(18, 175, 68);;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.slider progress{
+    width: 200px;
+    height: 10px;
+    -webkit-appearance: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.slider progress::-webkit-progress-bar{
+    background-color: #222222;
+}
+.slider progress::-webkit-progress-value{
+    background-color: rgb(18, 175, 68);;
+}
+.sliderValue{
+    font-family: "Google Sans Regular", sans-serif;
+    width: 27px;
+    align-items: center;
+    height: 20px;
+    margin-left: 10px;
+    text-align: center;
+}
+
+@media only screen and (max-width: 816px){
+    footer{
+        height: 15vh;
+    }
+    .currentSongInfo{
+        width: 75vw;
+        font-size: 0.75em;
+        align-items: center;
+        padding: -5px 10px;
+    }
+    .playback{
+        width: 60px;
+    }
+    .seekbar{
+        bottom: 80px;
+        width: 88%;
+        margin-inline: 6%;
+    }
+    #shuffleButton{
+        display: none;    
+    }
+    #nextButton{
+        display: none;    
+    }
+    #previousButton{
+        display: none;    
+    }
+    #repeatButton{
+        display: none;    
+    }
+    .additional{
+        display: none;
+    }
+    .totalTime{
+        display: none;
+    }
+    .elapsedTime{
+        display: none;
+    }
+}
+@media only screen and (max-width: 600px){
+    footer{
+        flex-direction: column;
+        height: 200px;
+    }
+    .footer-sign-up{
+        margin-bottom: 20px;
+    }
+    .seekbar{
+        bottom: 125px;
+    }
+}
+@media only screen and (max-width: 360px){
+    footer{
+        flex-direction: column;
+        height: 225px;
+    }
+    .footer-sign-up{
+        margin-bottom: 20px;
+    }
+}
+@media only screen and (max-width: 256px){
+    footer{
+        flex-direction: column;
+        height: 250px;
+    }
+    .footer-sign-up{
+        margin-bottom: 20px;
+    }
+}
+@media only screen and (max-width: 221px){
+    footer{
+        flex-direction: column;
+        height: 300px;
+    }
+    .footer-sign-up{
+        margin-bottom: 20px;
+    }
+}
+
+@media screen and (max-width: 816px){
+    
+}
